@@ -24,6 +24,7 @@ API keys anywhere in the tree.
 | [Gemini](providers/google-gemini.md) | Yes (see page) | Yes | Long context and multimodal work |
 | [Groq](providers/groq.md) | Yes (see page) | Yes | Raw inference speed |
 | [OpenRouter](providers/openrouter.md) | Yes (see page) | Yes | Trying many models behind one key |
+| [OriginCoder](providers/origincoder.md) | Yes (see page) | Yes | Prototyping with DeepSeek Flash |
 | [Workers AI](providers/cloudflare-workers-ai.md) | Yes (see page) | Yes | Edge and Workers deployments |
 | [Mistral](providers/mistral.md) | Yes (see page) | Mostly | EU-hosted general-purpose models |
 | [Cohere](providers/cohere.md) | Yes (see page) | Via compatibility API | RAG, embeddings, and reranking |
@@ -56,6 +57,7 @@ included credits — not that it is free forever or free at any volume.
 - [Google Gemini API](providers/google-gemini.md) — Google's hosted Gemini models, offered through the Gemini API in Google AI Studio with both a native REST/SDK interface and an OpenAI-compatible surface.
 - [Groq](providers/groq.md) — Groq serves open-weight models on its own LPU inference hardware and is known for very high token throughput on chat completions.
 - [OpenRouter](providers/openrouter.md) — A single OpenAI-compatible gateway that routes requests to many upstream model providers, including a rotating set of free-to-use model variants.
+- [OriginCoder](providers/origincoder.md) — Third-party gateway with a free DeepSeek Flash channel for individual developers.
 - [Cloudflare Workers AI](providers/cloudflare-workers-ai.md) — Inference on Cloudflare's global network, callable from Workers bindings or over REST, with a catalogue of open models identified by `@cf/.
 - [Mistral AI (La Plateforme)](providers/mistral.md) — Mistral's hosted API for its own open-weight and commercial models, with chat, embeddings, vision, and function calling.
 - [Cohere](providers/cohere.md) — Enterprise-oriented models for retrieval-augmented generation, embeddings, and reranking, plus a Command family of chat models.
